@@ -19,7 +19,7 @@ original.
 Files added for the reproduction
 --------------------------------
 The files added in this fork (run_reproduction.sh, collect_results.py, make_figure.py,
-reproduction.ipynb, README.md, SETUP.md, NOTES.md, CITATION.cff, logs/, results/, fig1.pdf)
+README.md, SETUP.md, NOTES.md, CITATION.cff, logs/, results/, fig1.pdf)
 are released under the MIT License:
 
 MIT License

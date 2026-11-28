@@ -19,7 +19,7 @@ run_job() {
     --preference_assum pr --num_prefs "$PREFS" --start_MDP $MDP_START --end_MDP $MDP_END $FLAG \
     --output_dir_prefix "$PREFIX" --extra_details "$TAG" > logs/train_${TAG}.log 2>&1
   python3 -m learn_advantage.analysis.get_scaled_returns --checkpoints_of_interest 1000 \
-    --preference_assum pr --num_prefs "$PREFS" --start_MDP $MDP_START --end_MDP $MDP_END $FLAG \
+    --preference_assum pr --num_prefs "$PREFS" --start_MDP $MDP_START --end_MDP $MDP_END \
     --modes deterministic --output_dir_prefix "$PREFIX" --extra_details "$TAG" > logs/eval_${TAG}.log 2>&1
   echo "[$(date +%T)] done  $TAG (exit $?)"
 }
