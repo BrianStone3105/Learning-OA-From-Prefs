@@ -85,7 +85,7 @@ def train(
     check_points = [1, 10, 100, 200, 500, 1000, 10000, 30000]
 
     # format the preference dataset
-    torch.manual_seed(0)  # for exact reproducibility
+    torch.manual_seed(int(os.environ.get("SEED", "0")))  # for exact reproducibility (SEED env var added for this reproduction)
     X_train = format_X(aX)
     if hasattr(ay[0], "__len__"):
         y_train = format_y(ay, "arr")

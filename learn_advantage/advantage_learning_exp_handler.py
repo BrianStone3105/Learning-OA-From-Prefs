@@ -104,7 +104,7 @@ def main():
             + " preferences..."
         )
         for trial in range(start_MDP, end_MDP):
-            np.random.seed(n_runs)
+            np.random.seed(n_runs + 1000 * int(os.environ.get("SEED", "0")))
             n_runs += 1
 
             all_states = None
