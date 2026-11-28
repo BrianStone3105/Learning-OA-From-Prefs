@@ -1,0 +1,43 @@
+LICENCE NOTE FOR THIS FORK
+==========================
+
+Original code
+-------------
+The original repository (https://github.com/Stephanehk/Learning-OA-From-Prefs) does not
+include a licence file. Without a licence, all rights to the original code (the
+learn_advantage/ package, scripts/, data/ and the original README) remain with the
+original authors: W. Bradley Knox, Stephane Hatgis-Kessell, Sigurdur Orn Adalgeirsson,
+Serena Booth, Anca Dragan, Peter Stone and Scott Niekum. This fork was made with GitHub's
+fork feature so that the authors' history and attribution are preserved. It does not grant
+any new rights to the original code. Ask the original authors before reusing their code
+beyond what GitHub's Terms of Service allow for forks.
+
+Two lines of the original code were changed for this reproduction (an optional SEED
+environment variable; see NOTES.md). With SEED unset or 0, behaviour is identical to the
+original.
+
+Files added for the reproduction
+--------------------------------
+The files added in this fork (run_reproduction.sh, collect_results.py, make_figure.py,
+reproduction.ipynb, README.md, SETUP.md, NOTES.md, CITATION.cff, logs/, results/, fig1.pdf)
+are released under the MIT License:
+
+MIT License
+
+Copyright (c) 2026 Nazareth Remedios
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of these
+added files (the "Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.

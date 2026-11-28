@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this reproduction, please cite it as below, and cite the original paper (see preferred-citation)."
+title: "Reproduction of 'Learning Optimal Advantage from Preferences and Mistaking It for Reward' (Fig. 3, reduced)"
+type: software
+authors:
+  - family-names: Remedios
+    given-names: Nazareth
+    orcid: "https://orcid.org/0009-0000-7799-4435"
+version: 1.0.0
+date-released: 2026-11-28
+repository-code: "https://github.com/BrianStone3105/Learning-OA-From-Prefs"
+preferred-citation:
+  type: conference-paper
+  title: "Learning Optimal Advantage from Preferences and Mistaking It for Reward"
+  authors:
+    - family-names: Knox
+      given-names: W. Bradley
+    - family-names: Hatgis-Kessell
+      given-names: Stephane
+    - family-names: Adalgeirsson
+      given-names: Sigurdur Orn
+    - family-names: Booth
+      given-names: Serena
+    - family-names: Dragan
+      given-names: Anca
+    - family-names: Stone
+      given-names: Peter
+    - family-names: Niekum
+      given-names: Scott
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  volume: 38
+  issue: 9
+  year: 2024
+  doi: "10.1609/aaai.v38i9.28870"
