@@ -1,0 +1,15 @@
+[17:06:18] start fig3_seed0_with_abs
+[17:06:18] start fig3_seed0_no_abs
+[17:08:33] done  fig3_seed0_with_abs (exit 0)
+[17:08:34] done  fig3_seed0_no_abs (exit 0)
+ALL DONE
+condition  num_prefs                method  paper_pct  my_pct_seed0  my_pct_seed1  my_pct_seed2  my_pct_mean  my_pct_std  diff_pp  n_seeds  n_mdps
+   no_abs       1000          greedy A*hat       50.0           0.0           NaN           NaN          0.0         0.0    -50.0        1       1
+   no_abs       1000 greedy Q* (r = A*hat)        0.0           0.0           NaN           NaN          0.0         0.0      0.0        1       1
+ with_abs       1000          greedy A*hat       43.3           0.0           NaN           NaN          0.0         0.0    -43.3        1       1
+ with_abs       1000 greedy Q* (r = A*hat)       26.7           0.0           NaN           NaN          0.0         0.0    -26.7        1       1
+saved fig1.pdf and fig1_grayscale_check.png
+
+real	2m19.558s
+user	3m43.494s
+sys	0m4.531s
