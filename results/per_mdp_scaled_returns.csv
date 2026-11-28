@@ -1,0 +1,121 @@
+seed,condition,num_prefs,method,mdp,scaled_return,near_optimal
+0,no_abs,1000,greedy A*hat,100,-2.923983438055201,0
+0,no_abs,1000,greedy A*hat,101,-15.9256327971584,0
+0,no_abs,1000,greedy A*hat,102,-2.551871207429121,0
+0,no_abs,1000,greedy A*hat,103,-14.663878188854321,0
+0,no_abs,1000,greedy A*hat,104,-0.5682539711149661,0
+1,no_abs,1000,greedy A*hat,100,-1.4008491653066786,0
+1,no_abs,1000,greedy A*hat,101,-15.9256327971584,0
+1,no_abs,1000,greedy A*hat,102,0.8929324086566963,0
+1,no_abs,1000,greedy A*hat,103,-16.900933734848124,0
+1,no_abs,1000,greedy A*hat,104,-0.5738518208544119,0
+2,no_abs,1000,greedy A*hat,100,0.3585858699199054,0
+2,no_abs,1000,greedy A*hat,101,-15.9256327971584,0
+2,no_abs,1000,greedy A*hat,102,0.9782419250782556,1
+2,no_abs,1000,greedy A*hat,103,-16.900933734848124,0
+2,no_abs,1000,greedy A*hat,104,-0.5741204554466275,0
+0,no_abs,1000,greedy Q* (r = A*hat),100,-2.923983438055201,0
+0,no_abs,1000,greedy Q* (r = A*hat),101,-15.91260987636205,0
+0,no_abs,1000,greedy Q* (r = A*hat),102,-35.26411729137973,0
+0,no_abs,1000,greedy Q* (r = A*hat),103,-30.34619875348952,0
+0,no_abs,1000,greedy Q* (r = A*hat),104,-0.5773182029076795,0
+1,no_abs,1000,greedy Q* (r = A*hat),100,-2.923983438055201,0
+1,no_abs,1000,greedy Q* (r = A*hat),101,-15.88127866041517,0
+1,no_abs,1000,greedy Q* (r = A*hat),102,0.8518726119362632,0
+1,no_abs,1000,greedy Q* (r = A*hat),103,-30.380243009751705,0
+1,no_abs,1000,greedy Q* (r = A*hat),104,-0.6017873242730201,0
+2,no_abs,1000,greedy Q* (r = A*hat),100,-2.9247850108545452,0
+2,no_abs,1000,greedy Q* (r = A*hat),101,-15.904767940414606,0
+2,no_abs,1000,greedy Q* (r = A*hat),102,0.8136640876610002,0
+2,no_abs,1000,greedy Q* (r = A*hat),103,-30.380243009751705,0
+2,no_abs,1000,greedy Q* (r = A*hat),104,-0.5770532990592964,0
+0,no_abs,3000,greedy A*hat,100,-2.923983438055201,0
+0,no_abs,3000,greedy A*hat,101,-15.9256327971584,0
+0,no_abs,3000,greedy A*hat,102,0.2134114404283735,0
+0,no_abs,3000,greedy A*hat,103,-12.429057560087191,0
+0,no_abs,3000,greedy A*hat,104,-0.5757130672121584,0
+1,no_abs,3000,greedy A*hat,100,-2.923983438055201,0
+1,no_abs,3000,greedy A*hat,101,-15.9256327971584,0
+1,no_abs,3000,greedy A*hat,102,0.906578938539086,1
+1,no_abs,3000,greedy A*hat,103,-16.900933734848124,0
+1,no_abs,3000,greedy A*hat,104,-0.5765040562589987,0
+2,no_abs,3000,greedy A*hat,100,-2.923983438055201,0
+2,no_abs,3000,greedy A*hat,101,-15.9256327971584,0
+2,no_abs,3000,greedy A*hat,102,0.9782419250782556,1
+2,no_abs,3000,greedy A*hat,103,-14.66611310608099,0
+2,no_abs,3000,greedy A*hat,104,-0.5762388835156528,0
+0,no_abs,3000,greedy Q* (r = A*hat),100,-2.923983438055201,0
+0,no_abs,3000,greedy Q* (r = A*hat),101,-15.909959368122996,0
+0,no_abs,3000,greedy Q* (r = A*hat),102,-35.315277143996376,0
+0,no_abs,3000,greedy Q* (r = A*hat),103,-30.380243009751705,0
+0,no_abs,3000,greedy Q* (r = A*hat),104,-0.5850291610742485,0
+1,no_abs,3000,greedy Q* (r = A*hat),100,-2.923983438055201,0
+1,no_abs,3000,greedy Q* (r = A*hat),101,-15.873449770869955,0
+1,no_abs,3000,greedy Q* (r = A*hat),102,0.8136586186680768,0
+1,no_abs,3000,greedy Q* (r = A*hat),103,-30.324843315121598,0
+1,no_abs,3000,greedy Q* (r = A*hat),104,-0.5898112835252924,0
+2,no_abs,3000,greedy Q* (r = A*hat),100,-2.923983438055201,0
+2,no_abs,3000,greedy Q* (r = A*hat),101,-15.923008389557918,0
+2,no_abs,3000,greedy Q* (r = A*hat),102,0.8423339639673754,0
+2,no_abs,3000,greedy Q* (r = A*hat),103,-30.324843315121598,0
+2,no_abs,3000,greedy Q* (r = A*hat),104,-0.5873997506987835,0
+0,with_abs,1000,greedy A*hat,100,-0.20098354807072738,0
+0,with_abs,1000,greedy A*hat,101,-15.9256327971584,0
+0,with_abs,1000,greedy A*hat,102,-16.190196899468848,0
+0,with_abs,1000,greedy A*hat,103,0.9999957306132551,1
+0,with_abs,1000,greedy A*hat,104,0.0477654352215836,0
+1,with_abs,1000,greedy A*hat,100,0.6798535072711522,0
+1,with_abs,1000,greedy A*hat,101,-15.915197753500426,0
+1,with_abs,1000,greedy A*hat,102,-5.193760239130173,0
+1,with_abs,1000,greedy A*hat,103,-1.2283185597120463,0
+1,with_abs,1000,greedy A*hat,104,-0.16991466398710686,0
+2,with_abs,1000,greedy A*hat,100,-0.9189462224961509,0
+2,with_abs,1000,greedy A*hat,101,-15.917798687486513,0
+2,with_abs,1000,greedy A*hat,102,-4.846639916762728,0
+2,with_abs,1000,greedy A*hat,103,1.0000000000000004,1
+2,with_abs,1000,greedy A*hat,104,-0.32685473070339405,0
+0,with_abs,1000,greedy Q* (r = A*hat),100,-2.9247850108545452,0
+0,with_abs,1000,greedy Q* (r = A*hat),101,-15.909959368122996,0
+0,with_abs,1000,greedy Q* (r = A*hat),102,-35.325503496100325,0
+0,with_abs,1000,greedy Q* (r = A*hat),103,0.9999957306132551,1
+0,with_abs,1000,greedy Q* (r = A*hat),104,-0.5985776100987563,0
+1,with_abs,1000,greedy Q* (r = A*hat),100,-2.9319719694130533,0
+1,with_abs,1000,greedy Q* (r = A*hat),101,-15.9151847201446,0
+1,with_abs,1000,greedy Q* (r = A*hat),102,-35.27095968891076,0
+1,with_abs,1000,greedy Q* (r = A*hat),103,1.0000000000000004,1
+1,with_abs,1000,greedy Q* (r = A*hat),104,-0.6044653822767803,0
+2,with_abs,1000,greedy Q* (r = A*hat),100,-2.9343718815797804,0
+2,with_abs,1000,greedy Q* (r = A*hat),101,-15.9256327971584,0
+2,with_abs,1000,greedy Q* (r = A*hat),102,-35.29958314298535,0
+2,with_abs,1000,greedy Q* (r = A*hat),103,1.0000000000000004,1
+2,with_abs,1000,greedy Q* (r = A*hat),104,-0.5770532990592964,0
+0,with_abs,3000,greedy A*hat,100,0.6012200206984888,0
+0,with_abs,3000,greedy A*hat,101,-15.9256327971584,0
+0,with_abs,3000,greedy A*hat,102,-6.885863883407822,0
+0,with_abs,3000,greedy A*hat,103,0.9999957306132551,1
+0,with_abs,3000,greedy A*hat,104,0.920975326254477,1
+1,with_abs,3000,greedy A*hat,100,1.0,1
+1,with_abs,3000,greedy A*hat,101,-15.9256327971584,0
+1,with_abs,3000,greedy A*hat,102,-0.37606298743492356,0
+1,with_abs,3000,greedy A*hat,103,0.9999957306132551,1
+1,with_abs,3000,greedy A*hat,104,0.9474197703939916,1
+2,with_abs,3000,greedy A*hat,100,0.6808961007058513,0
+2,with_abs,3000,greedy A*hat,101,-15.9256327971584,0
+2,with_abs,3000,greedy A*hat,102,-2.79235574473598,0
+2,with_abs,3000,greedy A*hat,103,1.0000000000000004,1
+2,with_abs,3000,greedy A*hat,104,0.9481121156511594,1
+0,with_abs,3000,greedy Q* (r = A*hat),100,-2.9255865836538897,0
+0,with_abs,3000,greedy Q* (r = A*hat),101,-15.9256327971584,0
+0,with_abs,3000,greedy Q* (r = A*hat),102,-35.315292873497995,0
+0,with_abs,3000,greedy Q* (r = A*hat),103,1.0000000000000004,1
+0,with_abs,3000,greedy Q* (r = A*hat),104,-0.5898064849101436,0
+1,with_abs,3000,greedy Q* (r = A*hat),100,1.0,1
+1,with_abs,3000,greedy Q* (r = A*hat),101,-15.909959368122996,0
+1,with_abs,3000,greedy Q* (r = A*hat),102,-35.315978551393215,0
+1,with_abs,3000,greedy Q* (r = A*hat),103,1.0000000000000004,1
+1,with_abs,3000,greedy Q* (r = A*hat),104,0.9999912185217433,1
+2,with_abs,3000,greedy Q* (r = A*hat),100,-2.9255865836538897,0
+2,with_abs,3000,greedy Q* (r = A*hat),101,-15.9256327971584,0
+2,with_abs,3000,greedy Q* (r = A*hat),102,0.8511862456259166,0
+2,with_abs,3000,greedy Q* (r = A*hat),103,1.0000000000000004,1
+2,with_abs,3000,greedy Q* (r = A*hat),104,-0.5890038073619294,0

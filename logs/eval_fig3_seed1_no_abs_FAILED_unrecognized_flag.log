@@ -1,0 +1,13 @@
+usage: get_scaled_returns.py [-h] [--start_MDP START_MDP] [--end_MDP END_MDP]
+                             [--preference_model PREFERENCE_MODEL]
+                             [--preference_assum PREFERENCE_ASSUM]
+                             [--num_prefs NUM_PREFS]
+                             [--output_dir_prefix OUTPUT_DIR_PREFIX]
+                             [--extra_details EXTRA_DETAILS]
+                             [--preference_condition PREFERENCE_CONDITION]
+                             [--MDP_dir MDP_DIR]
+                             [--checkpoints_of_interest CHECKPOINTS_OF_INTEREST]
+                             [--output_dir OUTPUT_DIR]
+                             [--extra_details_for_saving EXTRA_DETAILS_FOR_SAVING]
+                             [--modes MODES]
+get_scaled_returns.py: error: unrecognized arguments: --dont_include_absorbing_transitions

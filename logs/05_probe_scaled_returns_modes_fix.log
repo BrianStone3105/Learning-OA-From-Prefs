@@ -1,0 +1,10 @@
+Deriving and evaluating policies for MDPs 100 to 102 with advantage approximates learned from 1000 preferences...
+=====================
+Training data: 1000 noiseless preferences, with segments containing transitions from the absorbing state
+=====================
+Training for 1000 epochs:
+    Greedy A*_hat model  % near optimal:  0.0
+    r_hat = A*_hat model % near optimal:  0.0
+    mean max_a(A*_hat(s,a)) across all states in all MDPs: 15.829573
+
+

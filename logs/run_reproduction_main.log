@@ -1,0 +1,13 @@
+[14:51:54] start fig3_seed0_no_abs
+[14:51:54] start fig3_seed0_with_abs
+[15:21:01] done  fig3_seed0_no_abs (exit 0)
+[15:21:01] start fig3_seed1_with_abs
+[15:28:43] done  fig3_seed0_with_abs (exit 0)
+[15:28:43] start fig3_seed1_no_abs
+[16:09:14] done  fig3_seed1_with_abs (exit 0)
+[16:09:14] start fig3_seed2_with_abs
+[16:12:31] done  fig3_seed1_no_abs (exit 0)
+[16:12:31] start fig3_seed2_no_abs
+[16:50:19] done  fig3_seed2_no_abs (exit 0)
+[16:54:16] done  fig3_seed2_with_abs (exit 0)
+ALL DONE

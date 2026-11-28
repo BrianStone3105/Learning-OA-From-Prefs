@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/Learning-OA-From-Prefs/learn_advantage/analysis/get_scaled_returns.py", line 324, in <module>
+    main()
+    ~~~~^^
+  File "/content/Learning-OA-From-Prefs/learn_advantage/analysis/get_scaled_returns.py", line 205, in main
+    rew_vects = np.load(rew_vects_fp)
+  File "/usr/local/lib/python3.13/dist-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/results/PROBE_checkpointed_reward_vecs/probe_100_True_regret_pr_mode=sigmoid_extended_SF=True_generalize_SF=False_num_prefs=1000_rew_vects.npy'
+Deriving and evaluating policies for MDPs 100 to 102 with advantage approximates learned from 1000 preferences...
+=====================
+Training data: 1000 noiseless preferences, with segments containing transitions from the absorbing state
+=====================
+Training for 1000 epochs:
+    Greedy A*_hat model  % near optimal:  0.0
+    r_hat = A*_hat model % near optimal:  0.0
+    mean max_a(A*_hat(s,a)) across all states in all MDPs: 15.829573
+
+
+Deriving and evaluating policies for MDPs 100 to 102 with advantage approximates learned from 1000 preferences...
